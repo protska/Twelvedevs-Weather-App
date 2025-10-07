@@ -1,0 +1,40 @@
+{
+  "hot": [
+    {
+      "image": "https://i.imgflip.com/30b1gx.jpg",
+      "text": "Когда на улице +30, а тебе надо идти на пары"
+    },
+    {
+      "text": "Кондиционер стал самым важным человеком в моей жизни",
+      "image": "https://i.imgflip.com/2/4t0m5.jpg"
+    }
+  ],
+  "warm": [
+    {
+      "image": "https://i.imgflip.com/1bij.jpg",
+      "text": "Идеальная погода для кофе и кода"
+    },
+    {
+      "text": "Когда открываешь окно и понимаешь, что жизнь прекрасна",
+      "image": "https://i.imgflip.com/2/1ihzfe.jpg"
+    }
+  ],
+  "cool": [
+    {
+      "image": "https://i.imgflip.com/23ls.jpg",
+      "text": "Когда прохладно, но еще не холодно"
+    }
+  ],
+  "cold": [
+    {
+      "image": "https://i.imgflip.com/1otk96.jpg",
+      "text": "Русская зима: надеваю всё, что есть в шкафу"
+    }
+  ],
+  "freezing": [
+    {
+      "image": "https://i.imgflip.com/1g8my4.jpg",
+      "text": "Когда на улице -20, а ты вспомнил, что оставил дома шапку"
+    }
+  ]
+}
